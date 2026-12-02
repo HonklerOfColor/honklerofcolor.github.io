@@ -65,7 +65,7 @@
         <li>The App does <strong>not</strong> require an account.</li>
         <li>The App does <strong>not</strong> collect personal data for advertising or analytics.</li>
         <li>Your preferences are stored <strong>only on your device</strong> (shared between the App and its widget).</li>
-        <li>The App requests <strong>public market data</strong> from third-party APIs over the internet.</li>
+        <li>The App requests <strong>public market data</strong> from our own price service and from third-party APIs over the internet.</li>
       </ul>
 
       <h2>Information Stored on Your Device</h2>
@@ -77,11 +77,14 @@
         <li>Refresh interval</li>
         <li>The last prices, used by the widget</li>
       </ul>
-      <p>This information stays on your device and is not uploaded to servers operated by the App developer.</p>
+      <p>This information stays on your device. Only the coins and the currency needed for a price request are sent, as described below.</p>
       <p>The App may also cache coin and company logo images locally to improve performance.</p>
 
+      <h2>Our Price Service</h2>
+      <p>For the most common coins the App and its widget get prices from our own price service at chart.honkler.at. It receives the coins and the currency you request and, as with any HTTPS connection, your IP address and the App version. The service keeps no access logs. It holds your IP address only in its working memory, to limit the number of requests per address; it is never written to disk or shared, and it is gone when the service restarts. The prices themselves come from CoinGecko.</p>
+
       <h2>Internet Access and Third-Party Services</h2>
-      <p>To show current prices, charts and logos, the App and its widget connect to these third-party services:</p>
+      <p>For all other prices, and for charts and logos, the App and its widget connect to these third-party services:</p>
       <ul>
         <li><a href="https://www.coingecko.com/">CoinGecko</a> – crypto prices, charts and search</li>
         <li><a href="https://www.binance.com/">Binance</a> – crypto prices and charts</li>

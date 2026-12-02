@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support – Crypto Overlay</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --fg: #1a1a1a;
+      --muted: #555;
+      --card: #fff;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111;
+        --fg: #f2f2f2;
+        --muted: #aaa;
+        --card: #1a1a1a;
+        --border: #333;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 0.35rem; }
+    h2 { font-size: 1.15rem; margin: 1.75rem 0 0.6rem; }
+    .meta { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.95rem; }
+    ul { padding-left: 1.2rem; }
+    a { color: #0b57d0; }
+    @media (prefers-color-scheme: dark) {
+      a { color: #6ea8fe; }
+    }
+    .button {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.65rem 1rem;
+      border-radius: 8px;
+      background: #0b57d0;
+      color: #fff !important;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>Crypto Overlay Support</h1>
+      <p class="meta">macOS menu bar crypto price overlay</p>
+
+      <p>Thanks for using Crypto Overlay. Use this page for help, feedback, and issue reports.</p>
+
+      <h2>Get help</h2>
+      <p>Send an email to <a href="mailto:honklerofcolor@gmail.com">honklerofcolor@gmail.com</a>. Please include your macOS version and what you see.</p>
+      <p>
+        <a class="button" href="mailto:honklerofcolor@gmail.com?subject=Crypto%20Overlay%20support">Email support</a>
+      </p>
+
+      <h2>Common topics</h2>
+      <ul>
+        <li><strong>Rate limit reached</strong> – CoinGecko’s free public API limits requests. Wait for the countdown, then try again. Longer refresh intervals (5 or 30 minutes) help.</li>
+        <li><strong>Missing coin / empty chart</strong> – Some coins have no Binance 1‑minute pair; the app falls back to CoinGecko data when available.</li>
+        <li><strong>Launch at Login</strong> – Works most reliably when the app is installed in <code>/Applications</code> and signed. Debug builds from Xcode may fail to register.</li>
+        <li><strong>Settings / overlay</strong> – Open the menu bar icon → Settings to change coins, layout, colors, and refresh interval.</li>
+      </ul>
+
+      <h2>Privacy</h2>
+      <p>Read the <a href="./privacy-policy.html">Privacy Policy</a>.</p>
+
+      <h2>App information</h2>
+      <ul>
+        <li>Platform: macOS 13 or later</li>
+        <li>Data sources: public CoinGecko and Binance market APIs</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

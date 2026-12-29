@@ -42,6 +42,7 @@
     }
     h1 { font-size: 1.75rem; margin: 0 0 0.35rem; }
     h2 { font-size: 1.15rem; margin: 1.75rem 0 0.6rem; }
+    h3 { font-size: 1rem; margin: 1.25rem 0 0.4rem; }
     p, li { color: var(--fg); }
     .meta { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.95rem; }
     ul { padding-left: 1.2rem; }
@@ -55,7 +56,7 @@
   <main>
     <div class="card">
       <h1>Privacy Policy for Crypto Overlay</h1>
-      <p class="meta">Last updated: December 2, 2026</p>
+      <p class="meta">Last updated: December 29, 2026</p>
 
       <p>Crypto Overlay (“the App”) is a macOS menu bar application that displays cryptocurrency market prices in a desktop overlay.</p>
       <p>This Privacy Policy explains what information the App handles and how it is used.</p>
@@ -65,7 +66,7 @@
         <li>The App does <strong>not</strong> require an account.</li>
         <li>The App does <strong>not</strong> collect personal data for advertising or analytics.</li>
         <li>Your preferences are stored <strong>only on your Mac</strong>.</li>
-        <li>The App requests <strong>public market data</strong> from third-party APIs over the internet.</li>
+        <li>The App requests <strong>public market data</strong> over the internet, from a service operated by the App developer and from CoinGecko.</li>
       </ul>
 
       <h2>Information Stored on Your Device</h2>
@@ -78,21 +79,24 @@
         <li>Overlay window position</li>
         <li>Optional launch-at-login preference</li>
       </ul>
-      <p>This information stays on your device and is not uploaded to servers operated by the App developer.</p>
+      <p>These settings stay on your device. Only the coins and currency needed for a price request are sent to the services below.</p>
       <p>The App may also cache coin logo images locally to improve performance.</p>
 
-      <h2>Internet Access and Third-Party Services</h2>
-      <p>To show current prices and charts, the App connects to public third-party market data services, including:</p>
+      <h2>Internet Access</h2>
+      <p>To show current prices, charts and coin logos, the App connects to the following services over HTTPS. Like any server, they receive technical request data: your IP address, the time of the request and the requested market data (such as coins and currency). The App sends no name, account or device identifier.</p>
+
+      <h3>Price service of the App developer (version 1.4 and later)</h3>
+      <p>Prices and charts for major coins come from <code>chart.honkler.at</code>, a server operated by the App developer. Requests also carry the App’s name and version.</p>
       <ul>
-        <li><a href="https://www.coingecko.com/">CoinGecko</a></li>
-        <li><a href="https://www.binance.com/">Binance</a></li>
+        <li>The service keeps <strong>no request logs</strong>.</li>
+        <li>Your IP address is held in memory only, for at most 10 minutes, to limit the number of requests per address. It is then discarded.</li>
       </ul>
-      <p>These services may receive technical request data typical of any HTTPS connection (such as IP address, time of request, and requested market data endpoints). That processing is governed by the respective third-party privacy policies:</p>
-      <ul>
-        <li><a href="https://www.coingecko.com/en/privacy">CoinGecko Privacy Policy</a></li>
-        <li><a href="https://www.binance.com/en/privacy">Binance Privacy Policy</a></li>
-      </ul>
-      <p>The App developer does not operate these services and does not control how they process technical connection data.</p>
+
+      <h3>CoinGecko</h3>
+      <p>Coin search, coin logos and data for all other coins come directly from <a href="https://www.coingecko.com/">CoinGecko</a>, which is also used when the price service does not answer. CoinGecko processes the request data under its own <a href="https://www.coingecko.com/en/privacy">privacy policy</a>. The App developer does not control this processing.</p>
+
+      <h3>Binance (version 1.3 and earlier only)</h3>
+      <p>Versions up to 1.3 also load short-term charts from <a href="https://www.binance.com/">Binance</a>, under the <a href="https://www.binance.com/en/privacy">Binance privacy policy</a>. Version 1.4 and later no longer connect to Binance.</p>
 
       <h2>Data the App Developer Does Not Collect</h2>
       <p>The App developer does <strong>not</strong> collect:</p>

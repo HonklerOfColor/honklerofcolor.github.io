@@ -88,8 +88,9 @@
       <h3>Price service of the App developer (version 1.4 and later)</h3>
       <p>Prices and charts for major coins come from <code>chart.honkler.at</code>, a server operated by the App developer. Requests also carry the App’s name and version.</p>
       <ul>
-        <li>The service keeps <strong>no request logs</strong>.</li>
-        <li>Your IP address is held in memory only, to limit the number of requests per address, and discarded at most 10 minutes after your last request.</li>
+        <li>The service keeps <strong>no access logs</strong>.</li>
+        <li>Your IP address is held in memory, to limit the number of requests per address, and discarded at most 10 minutes after your last request.</li>
+        <li>Only if a request fails for technical reasons may the server’s error log contain details of that request, including your IP address. This log is used for troubleshooting only. It is limited in size, and the oldest entries are deleted automatically.</li>
       </ul>
 
       <h3>CoinGecko</h3>

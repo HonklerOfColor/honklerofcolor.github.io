@@ -76,8 +76,8 @@
 
       <h2>Common topics</h2>
       <ul>
-        <li><strong>Rate limit reached</strong> – CoinGecko’s free public API limits requests. Wait for the countdown, then try again. Longer refresh intervals (5 or 30 minutes) help.</li>
-        <li><strong>Missing coin / empty chart</strong> – Some coins have no Binance 1‑minute pair; the app falls back to CoinGecko data when available.</li>
+        <li><strong>Rate limit reached</strong> – CoinGecko limits requests. This affects coin search and coins outside our own price service, or all coins while that service is unavailable. Wait for the countdown, then try again. Longer refresh intervals (5 or 30 minutes) help.</li>
+        <li><strong>Missing coin / empty chart</strong> – Less common coins load their data from CoinGecko, which can take a moment. Their 30-minute and 1-hour charts have fewer points.</li>
         <li><strong>Launch at Login</strong> – Works most reliably when the app is installed in <code>/Applications</code> and signed. Debug builds from Xcode may fail to register.</li>
         <li><strong>Settings / overlay</strong> – Open the menu bar icon → Settings to change coins, layout, colors, and refresh interval.</li>
       </ul>
@@ -88,7 +88,7 @@
       <h2>App information</h2>
       <ul>
         <li>Platform: macOS 13 or later</li>
-        <li>Data sources: public CoinGecko and Binance market APIs</li>
+        <li>Data sources: our own price service (data provided by CoinGecko, with CoinMarketCap as backup) and CoinGecko</li>
       </ul>
     </div>
   </main>
